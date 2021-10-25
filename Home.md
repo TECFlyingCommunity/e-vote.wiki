@@ -15,7 +15,7 @@ Projeto java
 ```
 Projeto vue?
 ``` bash
-yarn start
+yarn serve
 ```
 
 
