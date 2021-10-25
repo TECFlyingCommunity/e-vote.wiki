@@ -9,11 +9,11 @@
 
 # Como usar ?
 
-Projeto java
+Projeto serve
 ``` bash
 ./mvnw spring-boot:run
 ```
-Projeto vue?
+Projeto web
 ``` bash
 yarn serve
 ```
