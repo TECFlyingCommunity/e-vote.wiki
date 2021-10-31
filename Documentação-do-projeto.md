@@ -35,4 +35,4 @@ Usuários que necessitam do sistema para receberem votos se conseguirem a sua el
 O produto deverá conter um software com as tecnologias HTML, CSS, Java Script em plenas condições de funcionamento para executar as rotinas de Voto eleitoral, CRUD de administradores e candidatos a eleição,função administrador master que irá gerenciar outros administradores, validação dos eleitores para a comprovação da autenticidade dos documentos, integridade do voto, garantia do voto secreto e integridade da quantidade de votos por candidato.
 
 
-
+![Alt ou título da imagem](https://raw.githubusercontent.com/TECFlyingCommunity/e-vote/main/docs/unknown.png)
